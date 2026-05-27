@@ -1,0 +1,10 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "DAY_05",
+            "database": "${workspaceFolder:Day05_Business_Queries_MILAGROS}/Day05_practice.DB"
+        }
+    ]
+}
